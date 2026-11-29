@@ -1,20 +1,20 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:0D1117&height=180&section=header&text=Ahmed%20Elsayed&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=.NET%20Backend%20Developer%20%C2%B7%20Database%20Architect%20%C2%B7%20Frontend-Capable&descAlignY=55&descSize=16" width="100%"/>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=900&lines=.NET+Backend+Developer+%7C+Database+Architect;ASP.NET+Core+%7C+SQL+Server+%7C+Clean+Architecture;PHP+%26+Laravel+Backend+%7C+REST+API+Design;Frontend-Capable+%7C+React+%7C+Consuming+APIs;Security-First+%7C+SOLID+%7C+AI-Augmented" alt="Typing SVG" width="100%"/>
-
-<br>
-
+<img alt="Ahmed Elsayed, .NET backend developer" src=".github/assets/v50-hero-dark.png" width="100%">
 </div>
 
----
+<p align="center"><a href="#about">About</a> · <a href="#currently">Currently</a> · <a href="#featured">Work</a> · <a href="#argue">Argue with me</a> · <a href="#contact">Contact</a></p>
 
+Backend developer. I like the point where two sound designs disagree and someone has to pick one and live with it.
+
+<p align="center"><img alt="Phases: idea, structure, build, cost" src=".github/assets/v50-phase-dark.png" width="90%"></p>
+
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
+
+
+<a id="about"></a>
 ## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%238A2BE2" width="20" height="20" align="center" /> About
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 > "I build backends that hold. I consume frontends that work."
 
@@ -30,8 +30,9 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 <br>
 <img src="https://api.iconify.design/lucide/award.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Additional Skills**: Collaborative Git workflows, Python automation, and database schema modeling.
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
+<a id="currently"></a>
 ## <img src="https://api.iconify.design/lucide/radar.svg?color=%238A2BE2" width="20" height="20" align="center" /> Currently
 
 | Signal | Status |
@@ -42,7 +43,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | <img src="https://api.iconify.design/lucide/calendar-clock.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Next up** | TeamsLeech Bot automation is paused, resume date not set yet |
 | <img src="https://api.iconify.design/lucide/search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Open to** | Backend internships · .NET roles · PHP/Laravel projects · freelance API work |
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/component.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture Dashboard
 
@@ -56,7 +57,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 </div>
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Arsenal
 
@@ -116,7 +117,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <br>
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Training & Programs
 
@@ -129,8 +130,9 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%238A2BE2" width="14" height="14" align="center" /> **ITI (Information Technology Institute)** | Python & Flask Developer | Sep 2024 | Capstone: Personal Assistant App — Sierra ILS integration with Blueprints & Jinja2 |
 | <img src="https://api.iconify.design/lucide/university.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Capital University — B.I.S.** | Undergraduate Student | 2023 – Present | GPA 3.66 · Business Information Systems · 4th year |
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
+<a id="featured"></a>
 ## <img src="https://api.iconify.design/lucide/trophy.svg?color=%238A2BE2" width="20" height="20" align="center" /> Featured Projects — Dec 2025 to Now
 
 > Top work from Dec 2025 to now — flagship and recent ships. Full archive including older projects is in → **[PROJECTS.md](./PROJECTS.md)**
@@ -159,7 +161,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | [BIS Schedule Search](https://github.com/AhmedTyson/bis-schedule) — [demo](https://ahmedtyson.github.io/bis-schedule/) | JS · PWA · Netlify | Dec 13, 2025 – Feb 14, 2026 |
 | [Harizon & Gourmet Haven](https://github.com/AhmedTyson/BIS_Ecommerce_Frontend_project) — [portfolio](https://ahmedtyson.github.io/BIS_Ecommerce_Frontend_project/) | Bootstrap · CSS | Dec 09, 2025 |
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%238A2BE2" width="20" height="20" align="center" /> Verify It Yourself
 
@@ -173,7 +175,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | **TeamsLeech Bot** — Ruff + Mypy + pytest gate on every PR | [CI runs](https://github.com/AhmedTyson/TeamsLeech-Bot/actions) |
 | **Certificates** — GitHub Foundations, Python & Flask | [DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/track/f1d16eb46190782bc484d441ab62c26be5a3b7b4) · [Udemy](https://www.udemy.com/certificate/UC-853a36da-af1c-4bff-a5f6-4bc4b66a90e5/) |
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%238A2BE2" width="20" height="20" align="center" /> Activity & Metrics
 
@@ -213,7 +215,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <br>
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/award.svg?color=%238A2BE2" width="20" height="20" align="center" /> Verified Expertise
 
@@ -230,7 +232,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 </div>
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
 ## <img src="https://api.iconify.design/lucide/history.svg?color=%238A2BE2" width="20" height="20" align="center" /> Portfolio Changelog
 
@@ -246,8 +248,26 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | **Nov–Dec 2025** | Tafsilk fullstack platform — live at tafsilk.runasp.net |
 | **2024–Early 2025** | ITI Flask capstone · DEPI program · CollegeDB & OOP assignments |
 
----
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
+<a id="argue"></a>
+## How I make a call
+
+1. Name the problem in one sentence.
+2. Argue the other side properly.
+3. Pick one, write the cost next to it.
+4. Come back and see if I was wrong.
+
+### Argue with me about
+
+- Does this need to be a service, or is it a method call with ambitions?
+- Is this query worth an ORM?
+- What breaks first when the traffic arrives?
+- What did we decide not to build, and was that right?
+
+<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
+
+<a id="contact"></a>
 ## <img src="https://api.iconify.design/lucide/mail.svg?color=%238A2BE2" width="20" height="20" align="center" /> Let's Connect
 
 <br>
@@ -260,7 +280,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:0D1117&height=120&section=footer&text=Every+commit+is+a+step+toward+the+future&fontSize=16&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
+<img alt="Closing line" src=".github/assets/v50-footer-dark.png" width="100%">
 
 </div>
 
