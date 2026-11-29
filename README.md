@@ -1,10 +1,10 @@
 <div align="center">
-<img alt="Ahmed Elsayed, .NET backend developer" src=".github/assets/v50-hero-dark.png" width="100%">
+<img alt="Ahmed Elsayed, .NET and Laravel backend developer" src=".github/assets/v50-hero-laravel-dark.png" width="100%">
 </div>
 
 <p align="center"><a href="#about">About</a> · <a href="#currently">Currently</a> · <a href="#featured">Work</a> · <a href="#argue">Argue with me</a> · <a href="#contact">Contact</a></p>
 
-Backend developer. I like the point where two sound designs disagree and someone has to pick one and live with it.
+Backend developer working in .NET and Laravel. I like the point where two sound designs disagree and someone has to pick one and live with it.
 
 <p align="center"><img alt="Phases: idea, structure, build, cost" src=".github/assets/v50-phase-dark.png" width="90%"></p>
 
@@ -14,17 +14,15 @@ Backend developer. I like the point where two sound designs disagree and someone
 <a id="about"></a>
 ## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%238A2BE2" width="20" height="20" align="center" /> About
 
-<p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
-
 > "I build backends that hold. I consume frontends that work."
 
-.NET Backend Developer w/ Frontend Background. Business Information Systems undergraduate at **Capital University** (GPA: 3.66). Certified graduate of the **Digital Egypt Pioneers Initiative (DEPI)** 6-month .NET Developer scholarship track. 
+Backend Developer in .NET and Laravel, with a frontend background. Business Information Systems undergraduate at **Capital University** (GPA: 3.66). Certified graduate of the **Digital Egypt Pioneers Initiative (DEPI)** 6-month .NET Developer scholarship track. 
 
-Primary focus is backend systems with .NET — designing secure APIs, relational database optimization (SQL Server), and clean architecture. Frontend is a functional working capability (building UIs with React/JS and integrating APIs) rather than a primary focus. Under ThreeDOS (simulated software company), gained collaborative team experience and mentorship in backend workflows, delivering projects using PHP and Laravel.
+Primary focus is backend systems with .NET and Laravel — designing secure APIs, relational database optimization (SQL Server), and clean architecture. Frontend is a functional working capability (building UIs with React/JS and integrating APIs) rather than a primary focus. Under ThreeDOS (simulated software company), gained collaborative team experience and mentorship in backend workflows, delivering projects using PHP and Laravel (Laravel 12 REST APIs, Redis caching, JWT auth, team lead on the Task 9 e-commerce API).
 
 <br>
 
-<img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Backend Core**: ASP.NET Core · SQL Server · Entity Framework Core · REST API design · JWT.
+<img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Backend Core**: ASP.NET Core · Laravel · SQL Server · Entity Framework Core · REST API design · JWT.
 <br>
 <img src="https://api.iconify.design/lucide/layout.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Frontend Background**: React · JavaScript · HTML5/CSS3 · API consumption (REST integration).
 <br>
@@ -38,10 +36,10 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | Signal | Status |
 | :----- | :----- |
 | <img src="https://api.iconify.design/lucide/hammer.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Building** | **Conference Case Study shipped — Itinera (Team 2)** — Laravel 12 REST API (106 distinct `api/*` routes (213 operations / 178 distinct URIs, 107 GET, 120+ endpoints), PayMob HMAC, Groq AI) + Railway · **ThreeDOS Team 4 Leader** Task 9 E-Commerce API |
-| <img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Deepening** | ASP.NET Core clean architecture · auth flows · background services |
+| <img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Deepening** | ASP.NET Core clean architecture · Laravel REST APIs · auth flows · background services |
 | <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Studying** | B.I.S. @ Capital University — 4th year, GPA 3.66 |
 | <img src="https://api.iconify.design/lucide/calendar-clock.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Next up** | TeamsLeech Bot automation is paused, resume date not set yet |
-| <img src="https://api.iconify.design/lucide/search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Open to** | Backend internships · .NET roles · PHP/Laravel projects · freelance API work |
+| <img src="https://api.iconify.design/lucide/search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Open to** | Backend internships · .NET and Laravel roles · freelance API work |
 
 <p align="center"><img alt="divider" src=".github/assets/v50-divider-dark.png"></p>
 
@@ -64,9 +62,9 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 ### Backend Engineering — Primary
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,py,flask,php,laravel,sqlite&theme=dark&perline=8)](https://skillicons.dev) <img src=".github/assets/tech/sql-server.svg?v=2" width="48" height="48" alt="SQL Server" />
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,php,laravel,py,flask,sqlite&theme=dark&perline=8)](https://skillicons.dev) <img src=".github/assets/tech/sql-server.svg?v=2" width="48" height="48" alt="SQL Server" />
 
-*C# · .NET · Python · Flask · PHP · Laravel · SQLite · SQL Server*
+*C# · .NET · PHP · Laravel · Python · Flask · SQLite · SQL Server*
 
 </div>
 
