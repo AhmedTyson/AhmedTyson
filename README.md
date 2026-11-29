@@ -12,7 +12,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:terminal-square.svg?color=%238A2BE2" width="20" height="20" align="center" /> About
+## <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%238A2BE2" width="20" height="20" align="center" /> About
 
 ---
 
@@ -24,27 +24,26 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <br>
 
-<img src="https://api.iconify.design/lucide:server.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Backend Core**: ASP.NET Core · SQL Server · Entity Framework Core · REST API design · JWT.
+<img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Backend Core**: ASP.NET Core · SQL Server · Entity Framework Core · REST API design · JWT.
 <br>
-<img src="https://api.iconify.design/lucide:layout.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Frontend Background**: React · JavaScript · HTML5/CSS3 · API consumption (REST integration).
+<img src="https://api.iconify.design/lucide/layout.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Frontend Background**: React · JavaScript · HTML5/CSS3 · API consumption (REST integration).
 <br>
-<img src="https://api.iconify.design/lucide:award.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Additional Skills**: Collaborative Git workflows, Python automation, and database schema modeling.
+<img src="https://api.iconify.design/lucide/award.svg?color=%238A2BE2" width="16" height="16" align="center" /> **Additional Skills**: Collaborative Git workflows, Python automation, and database schema modeling.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:radar.svg?color=%238A2BE2" width="20" height="20" align="center" /> Currently
+## <img src="https://api.iconify.design/lucide/radar.svg?color=%238A2BE2" width="20" height="20" align="center" /> Currently
 
 | Signal | Status |
 | :----- | :----- |
-| <img src="https://api.iconify.design/lucide:hammer.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Building** | **Conference Case Study shipped — Itinera (Team 2)** — Laravel 12 REST API (106 distinct `api/*` routes (213 operations / 178 distinct URIs, 107 GET, 120+ endpoints), PayMob HMAC, Groq AI) + Railway · **ThreeDOS Team 4 Leader** Task 9 E-Commerce API |
-| <img src="https://api.iconify.design/lucide:server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Deepening** | ASP.NET Core clean architecture · auth flows · background services |
-| <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Studying** | B.I.S. @ Capital University — 3rd year, GPA 3.66 |
-| <img src="https://api.iconify.design/lucide:calendar-clock.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Next up** | TeamsLeech Bot resumes Sep 30 — new semester automation cycle |
-| <img src="https://api.iconify.design/lucide:search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Open to** | Backend internships · .NET roles · PHP/Laravel projects · freelance API work |
+| <img src="https://api.iconify.design/lucide/hammer.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Building** | **TeamUp v1.0** — .NET 11 Clean Architecture Web API + React 19 SPA: cross-faculty team formation, student organization recruitment, workshop scheduling, 60-second HMAC-SHA256 QR/PIN attendance, immutable scoring ledger · **ThreeDOS Team 4 Leader** Task 9 E-Commerce API |
+| <img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Deepening** | ASP.NET Core clean architecture · auth flows · background services |
+| <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Studying** | B.I.S. @ Capital University — 4th year, GPA 3.66 |
+| <img src="https://api.iconify.design/lucide/search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Open to** | Backend internships · .NET roles · PHP/Laravel projects · freelance API work |
 
 ---
 
-## <img src="https://api.iconify.design/lucide:component.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture Dashboard
+## <img src="https://api.iconify.design/lucide/component.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture Dashboard
 
 <div align="center">
 
@@ -58,7 +57,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Arsenal
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Arsenal
 
 ### Backend Engineering — Primary
 <div align="center">
@@ -95,55 +94,56 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="48" height="48" alt="Notion" /> <img src="https://api.iconify.design/simple-icons:ollama.svg?color=white" width="48" height="48" alt="Ollama" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt="EF Core" /> <img src="https://api.iconify.design/logos:jwt-icon.svg" width="48" height="48" alt="JWT" /> <img src=".github/assets/tech/opencode.svg?v=2" width="48" height="48" alt="OpenCode" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="48" height="48" alt="Notion" /> <img src="https://api.iconify.design/simple-icons/ollama.svg?color=white" width="48" height="48" alt="Ollama" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt="EF Core" /> <img src="https://api.iconify.design/logos/jwt-icon.svg" width="48" height="48" alt="JWT" /> <img src=".github/assets/tech/opencode.svg?v=2" width="48" height="48" alt="OpenCode" />
 
 *Notion · Ollama · EF Core · JWT · OpenCode*
 
 </div>
 
-### <img src="https://api.iconify.design/lucide:bot.svg?color=%238A2BE2" width="18" height="18" align="center" /> Agentic Tooling & Advanced AI Workflows
+### <img src="https://api.iconify.design/lucide/bot.svg?color=%238A2BE2" width="18" height="18" align="center" /> Agentic Tooling & Advanced AI Workflows
 
 > **AI-Augmented Engineering Environment:** Operating a heavily customized OpenCode CLI ecosystem optimized for architectural precision, token efficiency, and automated quality control.
 
 | System | Capabilities & Protocols |
 | :--- | :--- |
-| <img src="https://api.iconify.design/lucide:git-merge.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Development Protocols** | **SDD & TDD Enforced:** Strict Spec-Driven Development. No "vibe coding". Mandatory SPEC.md blueprints and Test-Driven lifecycles before execution. |
-| <img src="https://api.iconify.design/lucide:shield-check.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Automated Quality Guards** | Custom LLM inspector skills (`clean-code-guard`, `test-guard`, `docs-guard`) auditing all generated output against SOLID, DRY, and architecture standards. |
-| <img src="https://api.iconify.design/lucide:minimize-2.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Token & Context Mastery** | Caveman ultra-compression logic (75% token reduction), aggressive Context Purging to prevent LLM token rot, and local `audit-tokens` profiling. |
-| <img src="https://api.iconify.design/lucide:server-cog.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Framework-Specific MCPs** | Model Context Protocol (MCP) servers explicitly tailored for backend frameworks: mcp-dotnet, mcp-laravel, artisan, and dotnet-ef. |
-| <img src="https://api.iconify.design/lucide:book-marked.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Knowledge Persistence** | CLI-driven **Notion API** integration (`ntn`). Automated markdown styling, Mermaid architecture diagrams, and custom alerts pushed directly to the Notion Brain. |
-| <img src="https://api.iconify.design/lucide:map.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Codebase Cartography** | **Serena MCP** for rapid codebase mapping and symbol tracking, paired with **Context7 MCP** for real-time framework documentation retrieval. |
+| <img src="https://api.iconify.design/lucide/git-merge.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Development Protocols** | **SDD & TDD Enforced:** Strict Spec-Driven Development. No "vibe coding". Mandatory SPEC.md blueprints and Test-Driven lifecycles before execution. |
+| <img src="https://api.iconify.design/lucide/shield-check.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Automated Quality Guards** | Custom LLM inspector skills (`clean-code-guard`, `test-guard`, `docs-guard`) auditing all generated output against SOLID, DRY, and architecture standards. |
+| <img src="https://api.iconify.design/lucide/minimize-2.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Token & Context Mastery** | Caveman ultra-compression logic (75% token reduction), aggressive Context Purging to prevent LLM token rot, and local `audit-tokens` profiling. |
+| <img src="https://api.iconify.design/lucide/server-cog.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Framework-Specific MCPs** | Model Context Protocol (MCP) servers explicitly tailored for backend frameworks: mcp-dotnet, mcp-laravel, artisan, and dotnet-ef. |
+| <img src="https://api.iconify.design/lucide/book-marked.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Knowledge Persistence** | CLI-driven **Notion API** integration (`ntn`). Automated markdown styling, Mermaid architecture diagrams, and custom alerts pushed directly to the Notion Brain. |
+| <img src="https://api.iconify.design/lucide/map.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Codebase Cartography** | **Serena MCP** for rapid codebase mapping and symbol tracking, paired with **Context7 MCP** for real-time framework documentation retrieval. |
 
 <br>
 
 ---
 
-## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Training & Programs
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Training & Programs
 
 <br>
 
 | Program | Role | Period | Outcome |
 | :------ | :--- | :----- | :------ |
-| <img src="https://api.iconify.design/lucide:server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **ThreeDOS Backend Program** `Backend Delegate` | Backend Delegate | Apr 2026 – Present | PHP · Laravel 12 · REST API design · Redis caching · JWT auth — team lead on Task 9 e-commerce API, individual tasks delivered across sessions 4–7 |
-| <img src="https://api.iconify.design/simple-icons:egypt.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Digital Egypt Pioneers Initiative (DEPI)** | Full Stack .NET Developer Track | 2025 | Certified graduate — Tafsilk as capstone · 6 C# OOP assignments · 7 SQL tasks |
-| <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%238A2BE2" width="14" height="14" align="center" /> **ITI (Information Technology Institute)** | Python & Flask Developer | Sep 2024 | Capstone: Personal Assistant App — Sierra ILS integration with Blueprints & Jinja2 |
-| <img src="https://api.iconify.design/lucide:university.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Capital University — B.I.S.** | Undergraduate Student | 2023 – Present | GPA 3.66 · Business Information Systems · 3rd year |
+| <img src="https://api.iconify.design/lucide/server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **ThreeDOS Backend Program** `Backend Delegate` | Backend Delegate | Apr 2026 – Present | PHP · Laravel 12 · REST API design · Redis caching · JWT auth — team lead on Task 9 e-commerce API, individual tasks delivered across sessions 4–7 |
+| <img src="https://api.iconify.design/circle-flags/eg.svg" width="14" height="14" align="center" /> **Digital Egypt Pioneers Initiative (DEPI)** | Full Stack .NET Developer Track | 2025 | Certified graduate — Tafsilk as capstone · 6 C# OOP assignments · 7 SQL tasks |
+| <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%238A2BE2" width="14" height="14" align="center" /> **ITI (Information Technology Institute)** | Python & Flask Developer | Sep 2024 | Capstone: Personal Assistant App — Sierra ILS integration with Blueprints & Jinja2 |
+| <img src="https://api.iconify.design/lucide/university.svg?color=%238A2BE2" width="14" height="14" align="center" /> **Capital University — B.I.S.** | Undergraduate Student | 2023 – Present | GPA 3.66 · Business Information Systems · 4th year |
 
 ---
 
-## <img src="https://api.iconify.design/lucide:trophy.svg?color=%238A2BE2" width="20" height="20" align="center" /> Featured Projects — Dec 2025 to Now
+## <img src="https://api.iconify.design/lucide/trophy.svg?color=%238A2BE2" width="20" height="20" align="center" /> Featured Projects — Dec 2025 to Now
 
 > Top work from Dec 2025 to now — flagship and recent ships. Full archive including older projects is in → **[PROJECTS.md](./PROJECTS.md)**
 
-### <img src="https://api.iconify.design/lucide:star.svg?color=%238A2BE2" width="18" height="18" align="center" /> Flagship
+### <img src="https://api.iconify.design/lucide/star.svg?color=%238A2BE2" width="18" height="18" align="center" /> Flagship
 
 | Project | Details |
 | :-- | :-- |
+| **[TeamUp — Student Collaboration & Gamification](https://github.com/AhmedTyson/TeamUp)** | **Stack:** ![.NET 11](https://img.shields.io/badge/.NET-11.0-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-15-239120?style=flat-square&logo=csharp&logoColor=white) ![EF Core 11](https://img.shields.io/badge/EF_Core-11-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black) ![SQL Server](https://img.shields.io/badge/SQL_Server-2022-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)<br>**Highlights:** Clean Architecture .NET 11 Web API with a decoupled React 19 SPA — cross-faculty team formation, student organization recruitment, workshop scheduling, rotating 60-second HMAC-SHA256 QR/PIN attendance, and an immutable scoring ledger with levels and badges. 348-test suite, GitHub Actions CI + Playwright E2E, Docker, MonsterASP.NET deployment.<br>**Timeline:** Nov 2026 |
 | **[Itinera — Conference Case Study](https://github.com/AhmedTyson/Team2-Conference-Project)** `Project Lead` | **Live:** [Deployed Showcase](https://itinera-showcase.vercel.app/) · [Docs](https://github.com/AhmedTyson/Team2-Conference-Project/wiki/Home.md) · [Repo](https://github.com/AhmedTyson/Team2-Conference-Project) · [Showcase Repo](https://github.com/AhmedTyson/itinera-showcase) · **Stack:** ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![PayMob](https://img.shields.io/badge/PayMob-0052CC?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)<br>**Highlights:** Luxury travel orchestration — Team 2 Fullstack **deployed showcase on Vercel** (threedos pattern). 106 distinct `api/*` routes (213 operations, 237 registrations, 107 GET), PayMob HMAC, Groq AI review, 44 migrations · 60+ orders, 106 distinct routes / 213 ops OpenAPI, 17 wiki docs, dual showcase (static + React/Vite/TS) — [apidog audit](https://github.com/AhmedTyson/itinera-showcase/blob/main/docs/apidog-portal-audit.md) (213/213 mock-ready, 28 gold +185 standard).<br>**Timeline:** Aug 01 – Aug 21, 2026 |
 | **[Tafsilk](https://github.com/AhmedTyson/Tafsilk)** | **Live:** [tafsilk.runasp.net](https://tafsilk.runasp.net) · **Stack:** ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)<br>**Highlights:** Multi-role e-commerce with Stripe, Google OAuth, and RBAC security.<br>**Timeline:** Nov 24 – Dec 07, 2025 |
-| **[TeamsLeech Bot](https://github.com/AhmedTyson/TeamsLeech-Bot)** | **Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)<br>**Highlights:** Async bot that monitors Teams lecture recordings and streams them to Telegram via MTProto — zero local bandwidth. Full CI/CD: Ruff, Mypy, pytest, semantic release.<br>**Status:** `Scheduled — Resumes Sep 30, 2026` · **Timeline:** Apr 11, 2026 |
+| **[TeamsLeech Bot](https://github.com/AhmedTyson/TeamsLeech-Bot)** | **Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)<br>**Highlights:** Async bot that monitors Teams lecture recordings and streams them to Telegram via MTProto — zero local bandwidth. Full CI/CD: Ruff, Mypy, pytest, semantic release.<br>**Status:** `Idle — automation paused, CI green` · **Timeline:** Apr 11, 2026 |
 
-### <img src="https://api.iconify.design/lucide:package.svg?color=%238A2BE2" width="18" height="18" align="center" /> Also Shipped This Cycle
+### <img src="https://api.iconify.design/lucide/package.svg?color=%238A2BE2" width="18" height="18" align="center" /> Also Shipped This Cycle
 
 | Project | Stack | Timeline |
 | :-- | :-- | :-- |
@@ -158,7 +158,23 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | [BIS Schedule Search](https://github.com/AhmedTyson/bis-schedule) — [demo](https://ahmedtyson.github.io/bis-schedule/) | JS · PWA · Netlify | Dec 13, 2025 – Feb 14, 2026 |
 | [Harizon & Gourmet Haven](https://github.com/AhmedTyson/BIS_Ecommerce_Frontend_project) — [portfolio](https://ahmedtyson.github.io/BIS_Ecommerce_Frontend_project/) | Bootstrap · CSS | Dec 09, 2025 |
 
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%238A2BE2" width="20" height="20" align="center" /> Activity & Metrics
+---
+
+## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%238A2BE2" width="20" height="20" align="center" /> Verify It Yourself
+
+> Every claim below has a link a reviewer can open in under a minute.
+
+| Claim | Where to check |
+| :---- | :------------- |
+| **TeamUp** — .NET 11 target, 348/348 tests, CI + Playwright E2E | [CI runs](https://github.com/AhmedTyson/TeamUp/actions) · [`Directory.Build.props`](https://github.com/AhmedTyson/TeamUp/blob/main/backend/Directory.Build.props) |
+| **Itinera** — 106 `api/*` routes / 213 operations, 44 migrations, 17 wiki docs | [Live showcase](https://itinera-showcase.vercel.app/) · [API audit](https://github.com/AhmedTyson/itinera-showcase/blob/main/docs/apidog-portal-audit.md) · [Wiki](https://github.com/AhmedTyson/Team2-Conference-Project/wiki/Home.md) |
+| **Tafsilk** — multi-role e-commerce, live | [tafsilk.runasp.net](https://tafsilk.runasp.net) |
+| **TeamsLeech Bot** — Ruff + Mypy + pytest gate on every PR | [CI runs](https://github.com/AhmedTyson/TeamsLeech-Bot/actions) |
+| **Certificates** — GitHub Foundations, Python & Flask | [DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/track/f1d16eb46190782bc484d441ab62c26be5a3b7b4) · [Udemy](https://www.udemy.com/certificate/UC-853a36da-af1c-4bff-a5f6-4bc4b66a90e5/) |
+
+---
+
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%238A2BE2" width="20" height="20" align="center" /> Activity & Metrics
 
 <br>
 
@@ -170,17 +186,13 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 <br>
 
-### <img src="https://api.iconify.design/lucide:zap.svg?color=%238A2BE2" width="18" height="18" align="center" /> Engineering Pulse
+### <img src="https://api.iconify.design/lucide/zap.svg?color=%238A2BE2" width="18" height="18" align="center" /> Engineering Pulse
 
 <div align="center">
 
 |            **Technical Velocity**            |                                                                                                                                                                               **Kinetic Rhythm & Session Intensity**                                                                                                                                                                               |
 | :------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="/github-metrics.svg" width="415"/> | <img src="https://streak-stats.demolab.com/?user=AhmedTyson&theme=radical&background=0d1117&stroke=8A2BE2&ring=8A2BE2&fire=FFD700&currStreakLabel=FFFFFF&hide_border=true" width="415"/> |
-
-|                     **Anime Soul**                     |
-| :----------------------------------------------------: |
-| <img src="/github-metrics-anime.svg?v=1" width="840"/> |
 
 </div>
 
@@ -198,7 +210,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 ---
 
-## <img src="https://api.iconify.design/lucide:award.svg?color=%238A2BE2" width="20" height="20" align="center" /> Verified Expertise
+## <img src="https://api.iconify.design/lucide/award.svg?color=%238A2BE2" width="20" height="20" align="center" /> Verified Expertise
 
 <div align="center">
 
@@ -215,12 +227,14 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 ---
 
-## <img src="https://api.iconify.design/lucide:history.svg?color=%238A2BE2" width="20" height="20" align="center" /> Portfolio Changelog
+## <img src="https://api.iconify.design/lucide/history.svg?color=%238A2BE2" width="20" height="20" align="center" /> Portfolio Changelog
 
-> Monthly snapshot of growth. Each month lives on its own branch (`readme/YYYY-MM`) and merges to `main` at month end.
+> Monthly snapshot of growth — what shipped, when it shipped, and what changed on this page.
 
 | Month | Highlights |
 | :---- | :--------- |
+| **Nov 2026** | **TeamUp v1.0** — .NET 11 Clean Architecture API + React 19 SPA, 348-test suite, CI + Playwright E2E · TeamsLeech CI hardening (5 PRs merged, pipeline green) · Profile rebuilt: broken icons fixed, TeamUp promoted to flagship, verify-it-yourself section added |
+| **Aug 2026** | **Itinera conference case study shipped** — Laravel 12 REST API (106 routes / 213 operations), PayMob HMAC, Groq AI review, 17 wiki docs, Vercel showcase |
 | **Jul 2026** | Added heavily customized AI/OpenCode setup to Tech Arsenal (SDD/TDD, Notion API, Caveman compression, MCPs) · Promoted ThreeDOS Delegate status + Team 4 Leader role for Task 9 (Laravel E-Commerce API) · Added zero-framework Doctorna API to showcase · Repositioned as .NET Backend Developer · Refined Architecture SVG rendering · CI/CD audit & security fix on TeamsLeech-Bot |
 | **Jun 2026** | TeamsLeech Bot v2.3.1 released · Full CI pipeline: Ruff + Mypy + pytest + semantic release · Savory Bistro launched |
 | **Apr–May 2026** | ThreeDOS Backend Program started (PHP · Laravel) · Artistic E-commerce · Synapse Library · C2C tasks delivered |
@@ -229,7 +243,7 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 
 ---
 
-## <img src="https://api.iconify.design/lucide:mail.svg?color=%238A2BE2" width="20" height="20" align="center" /> Let's Connect
+## <img src="https://api.iconify.design/lucide/mail.svg?color=%238A2BE2" width="20" height="20" align="center" /> Let's Connect
 
 <br>
 
