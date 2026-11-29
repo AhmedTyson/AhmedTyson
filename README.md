@@ -194,6 +194,10 @@ Primary focus is backend systems with .NET — designing secure APIs, relational
 | :------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | <img src="/github-metrics.svg" width="415"/> | <img src="https://streak-stats.demolab.com/?user=AhmedTyson&theme=radical&background=0d1117&stroke=8A2BE2&ring=8A2BE2&fire=FFD700&currStreakLabel=FFFFFF&hide_border=true" width="415"/> |
 
+|                     **Anime Soul**                     |
+| :----------------------------------------------------: |
+| <img src="/github-metrics-anime.svg?v=1" width="840"/> |
+
 </div>
 
 <br>
