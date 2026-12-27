@@ -1,74 +1,72 @@
 # All Projects — AhmedTyson
 
-> Complete archive of projects and engineering resources across backend, fullstack, automation, and frontend work. Flagship systems are highlighted in the [profile README](./README.md#work).
+> Complete archive of all projects, oldest to newest per category. The most important & newest (Dec 2025 → Now) are also featured in the [README](./README.md#featured-projects--dec-2025-to-now).
 
 ---
 
-### Fullstack & Flagship Systems
+### <img src="https://api.iconify.design/lucide:layers.svg?color=%238A2BE2" width="18" height="18" align="center" /> Fullstack Projects
 
-| Project | Stack | Highlights | Timeline |
-| :--- | :--- | :--- | :--- |
-| **[TeamUp](https://github.com/AhmedTyson/TeamUp)** · [Live](https://teamup-ieee.vercel.app) | `.NET 11` · `C# 15` · `EF Core 11` · `SQL Server` · `React 19` · `TypeScript` | Cross-faculty student team formation, org recruitment, rotating 60s HMAC-SHA256 QR/PIN attendance, immutable scoring ledger, keyset cursor pagination, zero physical cascades. **473/473 passing tests**, GitHub Actions CI + Playwright E2E, MonsterASP.NET + Vercel. | Nov – Dec 2026 |
-| **[LMS Backend](https://github.com/AhmedTyson/lms-laravel-backend)** · [ERD](https://github.com/AhmedTyson/lms-laravel-backend/blob/main/docs/DATABASE.md) | `Laravel 13` · `PHP 8.4` · `nWidart Modules` · `Spatie Permission (Teams)` · `JWT` · `Pest 4` · `Larastan L5` · `Filament 5` | Modular Learning Management System backend (9 modules, 19-table schema) with hierarchical delegated Access Management, Scramble OpenAPI docs, and CI enforcing Pest + Pint + Larastan L5. | Sep – Nov 2026 |
-| **[Itinera — Conference Case Study](https://github.com/AhmedTyson/Team2-Conference-Project)** `Project Lead` · [Showcase](https://itinera-showcase.vercel.app/) · [Wiki](https://github.com/AhmedTyson/Team2-Conference-Project/wiki/Home.md) · [Showcase Repo](https://github.com/AhmedTyson/itinera-showcase) | `Laravel 12` · `PHP 8.2+` · `JWT` · `Redis` · `PayMob HMAC` · `Groq AI` | Luxury travel orchestration platform (Team 2 Fullstack). 106 distinct `api/*` routes (213 OpenAPI operations), 44 migrations, PayMob HMAC SHA-512 webhooks, Groq AI itinerary review, 213/213 mock-ready Apidog audit, 17 wiki docs. | Aug 2026 |
-| **[Tafsilk](https://github.com/AhmedTyson/Tafsilk)** · [Live](https://tafsilk.runasp.net) | `ASP.NET Core` · `.NET 9` · `C#` · `SQL Server` · `Stripe` · `Google OAuth` | DEPI capstone — multi-role tailoring & e-commerce marketplace with multi-tailor order splitting, Stripe payments, Google OAuth, and RBAC security. | Nov – Dec 2025 |
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:shield-check.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Tafsilk](https://github.com/AhmedTyson/Tafsilk)** | **Live:** [External Link](https://tafsilk.runasp.net) <br> **Stack:** ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) <br> **Highlights:** Multi-role e-commerce with Stripe, Google OAuth, and RBAC security. <br> **Timeline:** Nov 24, 2025 – Dec 07, 2025 |
+| <img src="https://api.iconify.design/lucide:plane.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Itinera — Conference Case Study](https://github.com/AhmedTyson/Team2-Conference-Project)** | **Live:** [Deployed Showcase](https://itinera-showcase.vercel.app/) · [Docs](https://github.com/AhmedTyson/Team2-Conference-Project/wiki/Home.md) · [Repo](https://github.com/AhmedTyson/Team2-Conference-Project) · [Showcase Repo](https://github.com/AhmedTyson/itinera-showcase) <br> **Stack:** ![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtoken&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![PayMob](https://img.shields.io/badge/PayMob-0052CC?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F34B21?style=flat-square) <br> **Highlights:** Luxury travel orchestration — 106 distinct `api/*` routes (213 operations, 237 registrations, 107 GET), PayMob HMAC SHA-512, Groq AI itinerary review, executive telemetry PDF/Spreadsheet, 44 migrations · 34 seeders · 60+ seeded orders. Threedos-style README, 17 wiki docs. **Team 2 Fullstack** — threedos pattern conference-case-project. <br> **Timeline:** Aug 01 – Aug 21, 2026 |
 
----
+### <img src="https://api.iconify.design/lucide:users-round.svg?color=%238A2BE2" width="18" height="18" align="center" /> ThreeDOS — Backend Program Projects
 
-### ThreeDOS — Backend Program Projects
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:shopping-cart.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Task 9 — E-Commerce API](https://github.com/AhmedTyson/t4-3dos-backend-task9)** `Team Leader` | **Stack:** ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP_8.5-777BB4?style=flat-square&logo=php&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) <br> **Highlights:** Led Team 4 (8 members) building a production-grade Tech Accessories e-commerce REST API. JWT auth, RBAC (Admin/Customer), Redis caching middleware, transactional cart-to-order pipeline, Scramble API docs, PDF/XLSX report generation. All 10 phases completed. <br> **Team:** Team Leader · Mohamed Osama (Co-Leader) · 6 members <br> **Timeline:** Jul 5 – Jul 12, 2026 |
+| <img src="https://api.iconify.design/lucide:stethoscope.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Task 6 — Doctorna API](https://github.com/AhmedTyson/doctorna)** | **Stack:** ![PHP](https://img.shields.io/badge/Vanilla_PHP_8-777BB4?style=flat-square&logo=php&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) <br> **Highlights:** Zero-framework clinic management REST API — pure PHP 8, no Laravel. Repository Pattern (controllers never write SQL), stateless JWT via `firebase/php-jwt`, Redis auto-invalidation, PDO prepared statements, single Master Router with unified CORS + exception handling. <br> **Timeline:** Jun 29, 2026 |
+| <img src="https://api.iconify.design/lucide:server.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Tasks 4–7 — Individual Sessions](https://github.com/AhmedTyson/threedos-backend)** | **Stack:** ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) <br> **Highlights:** Progressive individual deliverables — Task 4: Organizo (PHP/PDO CRUD), Task 5: Airline API (ACID transactions), Task 6: Doctorna REST, Task 7: To-Do API (Laravel/Eloquent). Work forked by ThreeDOS org. <br> **Status:** `Backend Delegate — ongoing` <br> **Timeline:** Apr 30, 2026 – Present |
 
-| Project | Stack | Highlights | Timeline |
-| :--- | :--- | :--- | :--- |
-| **[Task 9 — E-Commerce API](https://github.com/AhmedTyson/t4-3dos-backend-task9)** `Team Leader` | `Laravel 12` · `PHP` · `Redis` · `JWT` | Led Team 4 (8 members) shipping a Tech Accessories e-commerce REST API: JWT auth, RBAC (Admin/Customer), Redis caching middleware, transactional cart-to-order pipeline, Scramble API docs, PDF/XLSX reports. | Jul 2026 |
-| **[Task 6 — Doctorna API](https://github.com/AhmedTyson/doctorna)** | `Vanilla PHP 8` · `Redis` · `JWT` · `PDO` | Zero-framework clinic management REST API — pure PHP 8 without Laravel. Repository Pattern, stateless JWT (`firebase/php-jwt`), Redis auto-invalidation, PDO prepared statements, unified Master Router. | Jun 2026 |
-| **[Tasks 4–7 — Individual Sessions](https://github.com/AhmedTyson/threedos-backend)** | `PHP` · `Laravel` | Progressive backend deliverables: Organizo (PHP/PDO CRUD), Airline API (ACID transactions), Doctorna REST, To-Do API (Laravel/Eloquent). | Apr – Sep 2026 |
-| **[GreenEco — Semi-Conference](https://github.com/AhmedTyson/Team3-backend-GreenEco)** · [PRD](https://github.com/AhmedTyson/threedos-backend/tree/main/semi-conference/docs/PRD.md) | `Laravel 12` · `JWT` | Semi-Conference recycling platform backend (Team 3) — pickups, tracking, and rewards. | Jul 2026 |
+### <img src="https://api.iconify.design/lucide:monitor.svg?color=%238A2BE2" width="18" height="18" align="center" /> Frontend Projects
 
----
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:utensils.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Savory Bistro](https://github.com/AhmedTyson/savory-bistro)** | **Live:** [Demo](https://ahmedtyson.github.io/savory-bistro/) <br> **Stack:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) <br> **Highlights:** Modern restaurant platform with dynamic menu management and React-based routing. <br> **Timeline:** Apr 02, 2026 |
+| <img src="https://api.iconify.design/lucide:search.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[BIS Schedule Search](https://github.com/AhmedTyson/bis-schedule)**              | **Live:** [External Link](https://ahmedtyson.github.io/bis-schedule/) <br> **Stack:** ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) <br> **Highlights:** Bilingual search engine with offline PWA support and worker-thread logic. <br> **Timeline:** Dec 13, 2025 – Feb 14, 2026            |
+| <img src="https://api.iconify.design/lucide:shopping-cart.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Artistic E-commerce](https://github.com/AhmedTyson/Artistic)** | **Stack:** ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) <br> **Highlights:** Handmade products marketplace and workshop booking platform. <br> **Timeline:** Mar 01, 2026 |
+| <img src="https://api.iconify.design/lucide:book-marked.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Synapse Library](https://github.com/AhmedTyson/synapse-library)**                         | **Live:** [Demo](https://ahmedtyson.github.io/synapse-library) <br> **Stack:** ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) <br> **Highlights:** Dynamic bilingual SPA for modular study docs and tracking. <br> **Timeline:** Feb 24, 2026                                                                                                                                   |
 
-### Automation & Developer Tools
+### <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%238A2BE2" width="18" height="18" align="center" /> College Projects
 
-| Project | Stack | Highlights | Timeline |
-| :--- | :--- | :--- | :--- |
-| **[TeamsLeech Bot](https://github.com/AhmedTyson/TeamsLeech-Bot)** | `Python 3.11` · `Pyrogram` · `HTTPX` · `Pydantic` · `GitHub Actions` | Async bot mirroring Microsoft Teams lecture recordings directly to Telegram via MTProto with zero local bandwidth, Telegram-pinned JSON state, PyNaCl OAuth2 token rotation, and Ruff/Mypy/pytest CI. *(Paused between semesters.)* | Apr – Dec 2026 |
-| **[Cloud Storage Bot](https://github.com/AhmedTyson/Telegrambot-node.js)** | `Node.js` · `Telegram Bot API` · `OAuth 2.0` | Telegram × Google Drive integration via OAuth 2.0. | Jun 2025 |
-| **[Admin Checklist](https://github.com/AhmedTyson/checklist-application)** · [Demo](https://ahmedtyson.github.io/checklist-application/learn-practice-js) | `JavaScript` · `ES Modules` | Vanilla JS ESM architecture with an administrative panel. | Feb 2026 |
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:leaf.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[GreenEco — Semi-Conference](https://github.com/AhmedTyson/Team3-backend-GreenEco)** | **Fork:** [Team3-backend-GreenEco](https://github.com/AhmedTyson/Team3-backend-GreenEco) <br> **Stack:** ![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square) <br> **Highlights:** Semi-Conference recycling platform (Team 3) — pickups, tracking, rewards. **Docs:** [PRD](https://github.com/AhmedTyson/threedos-backend/tree/main/semi-conference/docs/PRD.md) |
+| <img src="https://api.iconify.design/lucide:shopping-bag.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Harizon & Gourmet Haven](https://github.com/AhmedTyson/BIS_Ecommerce_Frontend_project)** | **Live:** [Portfolio](https://ahmedtyson.github.io/BIS_Ecommerce_Frontend_project/) <br> **Stack:** ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) <br> **Highlights:** Multi-brand retail and restaurant frontend layouts. <br> **Timeline:** Dec 09, 2025                                                                            |
+| <img src="https://api.iconify.design/lucide:bot.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Personal Assistant App](https://github.com/AhmedTyson/Personal-Assistance-ItI---Python-)**                                                | **Stack:** ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) <br> **Highlights:** ITI Capstone: Sierra ILS integration with Blueprints and Jinja2 templates. <br> **Timeline:** Sep 2024 |
+| <img src="https://api.iconify.design/lucide:utensils.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Talabat Simulator](https://github.com/AhmedTyson/College-team-assignment-1)**                                                        | **Stack:** ![Logic](https://img.shields.io/badge/Logic-Console-orange?style=flat-square) <br> **Highlights:** Console food delivery sim with cart management and receipt generation. <br> **Timeline:** Jun 1 – Dec 17, 2025                                                                            |
+| <img src="https://api.iconify.design/lucide:library.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Sierra ILS](https://github.com/AhmedTyson/college-project-assignment-1/tree/main/Library%20Management%20System)**                     | **Stack:** ![OOP](https://img.shields.io/badge/Logic-OOP-blue?style=flat-square) ![SOLID](https://img.shields.io/badge/Principle-SOLID-lightgrey?style=flat-square) <br> **Highlights:** OOP library management system utilizing SOLID principles and inheritance. <br> **Timeline:** May 31, 2025      |
+| <img src="https://api.iconify.design/lucide:calculator.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Car Loan Calculator](https://github.com/AhmedTyson/college-project-assignment-1/tree/main/Car%20Loan%20Calculator%20Application)** | **Stack:** ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-3776AB?style=flat-square) <br> **Highlights:** Amortization GUI with automated interest rates and validation logic. <br> **Timeline:** May 31, 2025                                                                                      |
 
----
+### <img src="https://api.iconify.design/lucide:users.svg?color=%238A2BE2" width="18" height="18" align="center" /> Student Activities & Task Delivery
 
-### Frontend Projects
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:check-circle.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[C2C Task Implementation](https://github.com/AhmedTyson/C2C-Task-8)** | **Stack:** ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square) <br> **Highlights:** Educational repository dedicated to submitting assigned development tasks and training exercises. <br> **Timeline:** Apr 2026 |
+| <img src="https://api.iconify.design/lucide:dog.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[PETOPIA Pet Adoption](https://github.com/AhmedTyson/PETOBIA-student-activity-team-project)** | **Live:** [Demo](https://ahmedtyson.github.io/PETOBIA-student-activity-team-project/) <br> **Stack:** ![Responsive](https://img.shields.io/badge/Responsive-UI-brightgreen?style=flat-square) <br> **Highlights:** Responsive mobile-first pet adoption site developed with a team for task delivery and learning. <br> **Timeline:** Mar 01, 2025 |
+| <img src="https://api.iconify.design/lucide:database.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[CollegeDB](https://github.com/AhmedTyson/Tasks/tree/main/1.%20SQL%20Tasks/CollegeDB%20project-%20Task%205)** | **Docs:** [View Output](https://ahmedtyson.github.io/Tasks/) <br> **Stack:** ![SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) <br> **Highlights:** Relational schema with stored procedures developed for DEPI training, focusing on task delivery and learning. <br> **Timeline:** May 2025 |
 
-| Project | Stack | Highlights | Timeline |
-| :--- | :--- | :--- | :--- |
-| **[Savory Bistro](https://github.com/AhmedTyson/savory-bistro)** · [Demo](https://ahmedtyson.github.io/savory-bistro/) | `React` · `JavaScript` | Restaurant platform with dynamic menu management and client-side routing. | Apr 2026 |
-| **[Artistic E-commerce](https://github.com/AhmedTyson/Artistic)** | `HTML5` · `CSS3` | Handmade products marketplace and creative workshop booking platform. | Mar 2026 |
-| **[Synapse Library](https://github.com/AhmedTyson/synapse-library)** · [Demo](https://ahmedtyson.github.io/synapse-library) | `JavaScript` | Bilingual SPA for modular study documentation and tracking. | Feb 2026 |
-| **[BIS Schedule Search](https://github.com/AhmedTyson/bis-schedule)** · [Demo](https://ahmedtyson.github.io/bis-schedule/) | `JavaScript` · `PWA` · `Netlify` | Bilingual (AR/EN) university schedule search engine with offline PWA support. | Dec 2025 – Feb 2026 |
-| **[Harizon & Gourmet Haven](https://github.com/AhmedTyson/BIS_Ecommerce_Frontend_project)** · [Portfolio](https://ahmedtyson.github.io/BIS_Ecommerce_Frontend_project/) | `Bootstrap` · `CSS3` | Multi-brand retail and restaurant frontend layouts. | Dec 2025 |
+### <img src="https://api.iconify.design/lucide:bot.svg?color=%238A2BE2" width="18" height="18" align="center" /> Automation & Bots
 
----
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:bot.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[TeamsLeech Bot](https://github.com/AhmedTyson/TeamsLeech-Bot)** | **Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) <br> **Highlights:** Async bot that monitors Microsoft Teams lecture recordings and streams them to Telegram via MTProto — zero local bandwidth. Full CI/CD pipeline with Ruff, Mypy, pytest, and semantic release. <br> **Status:** `Scheduled — Resumes Sep 30, 2026 (new semester)` <br> **Timeline:** Apr 11, 2026 |
+| <img src="https://api.iconify.design/lucide:cloud.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Cloud Storage Bot](https://github.com/AhmedTyson/Telegrambot-node.js)**        | **Stack:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![Telegram](https://img.shields.io/badge/Bot-Telegram-blue?style=flat-square) <br> **Highlights:** Telegram × Google Drive integration via OAuth 2.0. <br> **Timeline:** Jun 20, 2025                                  |
 
-### Academic & Training Projects
+### <img src="https://api.iconify.design/lucide:wrench.svg?color=%238A2BE2" width="18" height="18" align="center" /> Built Tools
 
-| Project | Stack | Highlights | Timeline |
-| :--- | :--- | :--- | :--- |
-| **C2C Task Implementation** *(Private repo)* | `JavaScript` | Training repository for assigned development tasks and exercises. | Apr 2026 |
-| **[Talabat Simulator](https://github.com/AhmedTyson/College-team-assignment-1)** | `Python` | Console food delivery simulator with cart management and receipt generation. | Jun – Dec 2025 |
-| **[Sierra ILS](https://github.com/AhmedTyson/college-project-assignment-1/tree/main/Library%20Management%20System)** | `Python` · `OOP` · `SOLID` | OOP library management system utilizing SOLID principles and inheritance. | May 2025 |
-| **[Car Loan Calculator](https://github.com/AhmedTyson/college-project-assignment-1/tree/main/Car%20Loan%20Calculator%20Application)** | `Python` · `Tkinter` | Amortization GUI with automated interest rate calculation and validation logic. | May 2025 |
-| **[CollegeDB](https://github.com/AhmedTyson/Tasks/tree/main/1.%20SQL%20Tasks/CollegeDB%20project-%20Task%205)** · [Output](https://ahmedtyson.github.io/Tasks/) | `T-SQL` · `SQL Server` | Relational database schema with stored procedures built for DEPI training. | May 2025 |
-| **[PETOPIA Pet Adoption](https://github.com/AhmedTyson/PETOBIA-student-activity-team-project)** · [Demo](https://ahmedtyson.github.io/PETOBIA-student-activity-team-project/) | `HTML5` · `CSS3` | Responsive mobile-first pet adoption site built in a student team. | Mar 2025 |
-| **[Personal Assistant App](https://github.com/AhmedTyson/Personal-Assistance-ItI---Python-)** | `Python` · `Flask` · `Jinja2` | ITI Capstone: Sierra ILS integration using Flask Blueprints and Jinja2 templates. | Sep 2024 |
+| Project | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:check-square.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Admin Checklist](https://github.com/AhmedTyson/checklist-application)** | **Live:** [Demo](https://ahmedtyson.github.io/checklist-application/learn-practice-js) <br> **Stack:** ![ES_Modules](https://img.shields.io/badge/ES_Modules-F7DF1E?style=flat-square) <br> **Highlights:** Vanilla JS ESM architecture with a robust administrative panel. <br> **Timeline:** Feb 12, 2026 |
 
----
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="18" height="18" align="center" /> Knowledge Hub
 
-### Knowledge Hub
-
-| Resource | Highlights | Timeline |
-| :--- | :--- | :--- |
-| **[Guides](https://github.com/AhmedTyson/Guides)** | Bilingual Git/GitHub roadmap (AR+EN), structured coding guide, CV writing guide. | Dec 2025 |
-| **[Tasks Archive](https://github.com/AhmedTyson/Tasks)** | 7 SQL tasks (including CollegeDB schema), 6 C# OOP assignments, DEPI schedule page. | May 2025 |
+| Resource | Details |
+| :-- | :-- |
+| <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Guides](https://github.com/AhmedTyson/Guides)**     | **Status:** `READ` <br> Bilingual Git/GitHub roadmap (AR+EN), vibe coding guide, CV writing guide. <br> **Timeline:** Dec 15, 2025                                 |
+| <img src="https://api.iconify.design/lucide:archive.svg?color=%238A2BE2" width="14" height="14" align="center" /> **[Tasks Archive](https://github.com/AhmedTyson/Tasks)** | **Status:** `READ` <br> 7 SQL tasks (including **CollegeDB** enterprise schema), 6 C# OOP assignments, DEPI schedule page. <br> **Timeline:** May 10 – May 23, 2025 |
 
 ---
 
-**Total: 25 projects/resources across 6 categories.** Last updated: Dec 2026.
+**Total: 23 projects/resources across 8 categories.** Refined from pre-hybrid README showcase. Full details preserved — Stack badges, Highlights, Timelines. Update this file when a new project ships instead of growing the main README. Last refined: Aug 21, 2026.
